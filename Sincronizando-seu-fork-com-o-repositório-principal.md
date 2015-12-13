@@ -31,4 +31,4 @@
 Créditos
 ---
 
-[pythonclub.com.br](https://github.com/pythonclub/pythonclub.github.io/wiki/Sincronizando-seu-fork-com-o-reposit%C3%B3rio-principal)
+[Pythonclub](https://github.com/pythonclub/pythonclub.github.io/wiki/Sincronizando-seu-fork-com-o-reposit%C3%B3rio-principal)
